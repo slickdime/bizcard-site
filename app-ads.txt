@@ -1,0 +1,2 @@
+# app-ads.txt for apps by SLICK DIME LLC
+google.com, pub-5612886994671196, DIRECT, f08c47fec0942fa0
